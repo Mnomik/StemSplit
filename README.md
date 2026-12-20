@@ -1,6 +1,6 @@
 # StemSplit
 
-**Local audio stem separation for music production.**
+**Local audio stem separation for Windows, powered by Demucs. No cloud uploads required.**
 
 **v0.3.1 · Windows · GPL-3.0-or-later**
 
@@ -63,6 +63,12 @@ npm.cmd start
 ```
 
 If Demucs is already installed, you can skip the two Python commands and set `$env:STEM_LOCAL_PYTHON` to the full path of that environment's `python.exe` before starting StemSplit. The first separation may need internet access to download model weights. Your audio is processed on your computer.
+
+## Feedback and support
+
+- [Report an issue or suggest an improvement](https://github.com/Mnomik/StemSplit/issues).
+- Include your application version, Windows version, steps to reproduce the issue and any relevant error message. Avoid including private files or personal information.
+- Explore the other tools in the [ON AIR software collection](https://github.com/Mnomik/On-AIR).
 
 ## License
 
