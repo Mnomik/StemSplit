@@ -1,16 +1,53 @@
 # StemSplit
 
-**Version 0.3.1 · Windows**
+**Local audio stem separation for music production.**
 
-StemSplit separates music tracks into individual stems on your Windows computer. Audio is processed locally, without uploading your tracks to the cloud.
+**v0.3.1 · Windows · GPL-3.0-or-later**
 
-[Download the Windows installer (0.3.1)](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1)
-
-Run the installer to install StemSplit or update an existing installation. It includes Electron, Python and Demucs. The first separation may need an internet connection to download the model weights.
-
-Version 0.3.1 fixes audio preview loading and adds compact **ES** and **EN** controls for the main interface. Some dialogs and engine messages remain in Spanish.
+[Download Windows installer](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1)
 
 ![StemSplit for Windows, showing the track, separation settings and output folder](CapturaStemsSpit.PNG)
+
+## Overview
+
+StemSplit separates music tracks into individual stems on your Windows computer using Demucs. Your audio is processed locally, without uploading your tracks to the cloud.
+
+## Features
+
+- Local audio source separation powered by Demucs.
+- Separation profiles and configurable output folder.
+- Audio preview.
+- Compact English and Spanish controls for the main interface.
+
+Version 0.3.1 fixes audio preview loading and adds compact **ES** and **EN** controls. Some dialogs and engine messages remain in Spanish.
+
+## Installation
+
+Download `StemSplit-Setup-0.3.1.exe` (approximately 271 MB) and run it to install StemSplit or update an existing installation. It includes Electron, Python and Demucs. The first separation may need an internet connection to download model weights.
+
+The installer SHA-256 digest published by GitHub is:
+
+```text
+88073a967584a68b2a0865fe14bba4627e8b048f3c8bc1e4d475cc9ca906f873
+```
+
+To compare the installer with the published digest, run `Get-FileHash -Algorithm SHA256` followed by the path to the downloaded file in PowerShell.
+
+## System requirements
+
+- Windows for the downloadable installer.
+- Sufficient free disk space for the installation, model weights and separated audio.
+- Internet access may be required for the initial model download.
+
+Processing time and resource usage depend on the separation model, track length and hardware. Exact minimum CPU, RAM and supported Windows versions have not been established here.
+
+## Usage
+
+1. Choose a track.
+2. Select a separation profile and an output folder.
+3. Click **Separate stems**.
+
+Each result is saved in a folder named after the track.
 
 ## Run version 0.3.1 from source on Windows
 
@@ -27,8 +64,10 @@ npm.cmd start
 
 If Demucs is already installed, you can skip the two Python commands and set `$env:STEM_LOCAL_PYTHON` to the full path of that environment's `python.exe` before starting StemSplit. The first separation may need internet access to download model weights. Your audio is processed on your computer.
 
-Choose a track, select a separation profile and an output folder, then click **Separate stems**. Each result is saved in a folder named after the track.
-
 ## License
 
-StemSplit is licensed under the GNU General Public License, version 3 or any later version (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for the full text.
+StemSplit is licensed under the GNU General Public License, version 3 or any later version (`GPL-3.0-or-later`). See [LICENSE](LICENSE).
+
+---
+
+Part of [ON AIR](https://github.com/Mnomik/On-AIR) · Developed by [Mnomik](https://github.com/Mnomik).
