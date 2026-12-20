@@ -4,7 +4,7 @@
 
 **v0.3.1 · Windows · GPL-3.0-or-later**
 
-[Download Windows installer](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1)
+[Download Windows installer](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1) · [Release history](RELEASES.md)
 
 ![StemSplit for Windows, showing the track, separation settings and output folder](CapturaStemsSpit.PNG)
 
@@ -47,7 +47,9 @@ Processing time and resource usage depend on the separation model, track length 
 2. Select a separation profile and an output folder.
 3. Click **Separate stems**.
 
-Each result is saved in a folder named after the track.
+The file picker and drop zone accept MP3, WAV, FLAC, M4A, OGG, AAC and AIFF extensions. Actual decoding depends on the audio codec and installed backend; these formats have not all been tested in this review.
+
+Each result is saved in a folder ending in `_stems`, named after the track.
 
 ## Run version 0.3.1 from source on Windows
 
@@ -64,10 +66,15 @@ npm.cmd start
 
 If Demucs is already installed, you can skip the two Python commands and set `$env:STEM_LOCAL_PYTHON` to the full path of that environment's `python.exe` before starting StemSplit. The first separation may need internet access to download model weights. Your audio is processed on your computer.
 
+## Build and reproducibility
+
+See [BUILD.md](BUILD.md) for the verified source/dependency inventory, checks performed and outstanding Windows packaging requirements.
+
 ## Feedback and support
 
 - [Report an issue or suggest an improvement](https://github.com/Mnomik/StemSplit/issues).
 - Include your application version, Windows version, steps to reproduce the issue and any relevant error message. Avoid including private files or personal information.
+- For vulnerabilities, follow the private reporting instructions in [SECURITY.md](SECURITY.md).
 - Explore the other tools in the [ON AIR software collection](https://github.com/Mnomik/On-AIR).
 
 ## License
